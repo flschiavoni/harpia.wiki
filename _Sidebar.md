@@ -1,0 +1,1 @@
+[Gerando Diagrama de classes](diagrama_de_classes)
