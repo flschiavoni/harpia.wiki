@@ -1,3 +1,3 @@
 Bem vindo a wiki do harpia!!
 
-[Como começar](como_comecar)
+[Como começar](Como-Começar)
