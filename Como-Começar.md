@@ -4,33 +4,33 @@ Realize um fork do projeto flschiavoni
 
 Siga os seguintes passos para começar:
 
-Se você não possui a ferramenta git, instale-a com o comando
+1. Se você não possui a ferramenta git, instale-a com o comando
 
 **sudo apt-get install git**
 
-Realize um git clone <endereço do seu repositório>
+2. Realize um git clone <endereço do seu repositório>
 
 **git clone https://github.com/flschiavoni/harpia.git**
 
-Acesse a pasta do harpia que foi baixada.
+3. Acesse a pasta do harpia que foi baixada.
 
 **cd harpia**
 
-Instale as dependências necessárias para o ramo newgui.
+4. Instale as dependências necessárias para o ramo newgui.
 
 **sudo apt-get install libopencv-dev python-opencv python-gtk2 python-glade2 python-gnome2 python-pip  libgoocanvas-2.0-common gir1.2-goocanvas-2.0**
+ 
+**sudo pip install BeautifulSoup4**
 
-** sudo pip install BeautifulSoup4**
-
-Mude de ramo através do comando 
+5. Mude de ramo através do comando 
 
 **git checkout newgui**
 
-Instale o harpia
+6. Instale o harpia
 
 **sudo python setup.py install**
 
-Execute-o digitando no terminal
+7. Execute-o digitando no terminal
 
 **harpia**
 
