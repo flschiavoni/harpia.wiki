@@ -4,13 +4,13 @@ Realize um fork do projeto flschiavoni
 
 Siga os seguintes passos para começar:
 
-1. Se você não possui a ferramenta git, instale-a com o comando
+Se você não possui a ferramenta git, instale-a com o comando
 
-**sudo apt-get install git**
+* **sudo apt-get install git**
 
-2. Realize um git clone <endereço do seu repositório>
+Realize um git clone <endereço do seu repositório>
 
-**git clone https://github.com/flschiavoni/harpia.git**
+* **git clone https://github.com/flschiavoni/harpia.git**
 
 3. Acesse a pasta do harpia que foi baixada.
 
