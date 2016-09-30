@@ -25,6 +25,8 @@ Exemplo:
             "TreeGroup": "Sound"
             }
 
+Os tipos de entrada e saída dependem da linguagem de programação e framework e são descritos aqui [Tipos de Entradas e saídas](Tipos-de-entradas-e-saídas).
+
 Caso o plugin tenha propriedades a serem configuradas pelo usuário, esta propriedade deverá ser adicionada na classe e descrita no método get_properties. Neste caso, este método também terá que ser reimplementado.
 
 Exemplo:
@@ -50,6 +52,58 @@ Descrevendo a entrada no get_properties:
 
 Estas propriedades deverão utilizar os tipos HARPIA_TYPE contidos no pacote harpia.GUI.components. Cada tipo de campo possui um conjunto de atributos que devem ser especificados. Veja [Campos Harpia](Campos-Harpia).
 Note que a propriedade é um dicionário cuja chave é o nome da propriedade e o valor é o valor padrão do campo.
+
+A geração de código é dividida em 5 seções de código: header, vars, function_call, dealloc e out_dealloc. Cada gerador utiliza estes campos de uma maneira. O plugin poderá então implementar 5 métodos para a geração de seu código. 
+
+    # ----------------------------------------------------------------------
+    def generate_header(self):
+        return ""
+
+    # ----------------------------------------------------------------------
+    def generate_vars(self):
+        return ""
+
+    # ----------------------------------------------------------------------
+    def generate_function_call(self):
+        return ""
+
+    # ----------------------------------------------------------------------
+    def generate_dealloc(self):
+        return ""
+
+    # ----------------------------------------------------------------------
+    def generate_out_dealloc(self):
+        return ""
+
+
+O conteúdo destes métodos variam de acordo com a linguagem de programação pois, obviamente o código a ser gerado é diferente em cada linguagem.
+
+## Plugins OpenCV
+
+Para plugins OpenCV, o método generate_vars deverá definir os InTypes e OutTypes do get_description do plugin. Para garantir que a conexão entre plugins aconteça, temos que seguir um padrão de código para estas variáveis. Toda entrada e/ou saída do tipo HRP_IMAGE deverá ser armazenada em uma variável do tipo IplImage e chamar block$id$_img_NX onde N é i para entrada e o para saída e X é o índice desta entrada em nosso dicionário. Veja o exemplo:
+
+    # ------------------------------------------------------------------------------
+    def get_description(self):
+        return {"Label": "And",
+                "Icon": "images/and.png",
+                "Color": "10:180:10:150",
+                "InTypes": {0: "HRP_IMAGE", 1: "HRP_IMAGE"},
+                "OutTypes": {0: "HRP_IMAGE"},
+                "TreeGroup": "Arithmetic and logical operations"
+                }
+
+
+    # ----------------------------------------------------------------------
+    def generate_vars(self):
+        return \
+            'IplImage * block$id$_img_i0 = NULL;\n'+ \
+            'IplImage * block$id$_img_i1 = NULL;\n' + \
+            'IplImage * block$id$_img_o0 = NULL;\n'
+
+Para consultar outros tipos de entrada e saída, verifique o [Foo Plugin OpenCV](Foo-Plugin-OpenCV) que apresenta todos os tipos de entradas e saídas e seus métodos de geração de código para C/OpenCV.
+
+
+
 
 
 
