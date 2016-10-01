@@ -9,6 +9,7 @@ Campo para valores inteiros. Utiliza um Gtk.SpinButton.
 | campo | função | default |
 | :---: | :---: | :---: |
 | name  | Label do campo | Vazio |
+| value<sup>[1](#myfootnote1)</sup> | Valor para o campo | 0 |
 | lower | Menor valor do campo | 0 |
 | upper | Maior valor do campo | sys.maxint (9223372036854775807) |
 | step | Incremento do campo | 1 |
@@ -40,13 +41,14 @@ Campo para seleção de múltiplas escolhas. Utiliza um Gtk.ComboboxText.
 | name  | Label do campo | Vazio |
 | values | Possíveis valores para o combobox separados por vírgula | [] |
 
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+# HARPIA_COMMENT
+
+Campo para textos com várias linhas. Utiliza um Gtk.TextView.
+
+| campo | função | default |
+| :---: | :---: | :---: |
+| name  | Label do campo | Vazio |
+
+
+
+<a name="myfootnote1">1</a>: Footnote content goes here
