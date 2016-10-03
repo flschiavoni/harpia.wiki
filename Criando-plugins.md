@@ -59,6 +59,13 @@ A geração de código é dividida em 5 seções de código: header, vars, funct
 
 O conteúdo destes métodos variam de acordo com a linguagem de programação pois, obviamente o código a ser gerado é diferente em cada linguagem.
 
+# Instalando plugins
+
+Uma vez finalizado, o plugin deve ser copiado para a pasta 
+
+    /usr/local/lib/python2.7/dist-packages/harpia-1.0-py2.7.egg/harpia/plugins/
+
+Note que é necessário permissão de root para fazer isto.
 
 # Configuração Estática
 
