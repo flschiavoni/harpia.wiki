@@ -1,3 +1,5 @@
+Configuração estática e dinâmica
+
 Um plugin do Harpia é uma classe Python que extende harpia.model.Plugin cujo nome do arquivo deverá ser o nome do plugin com letras minúsculas, seguindo o PEP8, e colocado em um diretório que representa sua linguagem de programação e framework.
 
 Exemplos:
