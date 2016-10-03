@@ -101,7 +101,7 @@ Os exemplos do plugin deverão ser instalados no diretório e são arquivos salv
                     "TreeGroup": "Experimental"
                     }
 
-Copie este arquivo para o diretório:
+Salve esta classe em um módulo chamado helloworld.py e copie este módulo para o diretório:
 
     /usr/local/lib/python2.7/dist-packages/harpia-1.0-py2.7.egg/harpia/plugins/C/openCV
 
