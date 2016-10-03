@@ -1,19 +1,26 @@
-Configuração estática e dinâmica
+Um plugin do Harpia segue algumas convenções para que o sistema reconheça-o como um plugin válido. Este documento descreve estas convenções.
 
-Um plugin do Harpia é uma classe Python que extende harpia.model.Plugin cujo nome do arquivo deverá ser o nome do plugin com letras minúsculas, seguindo o PEP8, e colocado em um diretório que representa sua linguagem de programação e framework.
+# Nome do plugin
+
+Um plugin do Harpia normalmente é uma classe Python que extende harpia.model.Plugin. O módulo Python ou nome do arquivo onde a classe está implementada deverá ser o nome do plugin com letras minúsculas, sem espaço. Os plugins são identificados por este nome de classe e, portanto, o mesmo deve ser único. O pacote do plugin deverá ser um diretório que representa sua linguagem de programação e framework. Tal valor será utilizado para agrupar plugins de uma mesma linguagem e framework tanto na GUI quanto em um diagrama.
 
 Exemplos:
 
-javascript/webaudio/meuplugin.py
-c/openCV/meupluginnovo.py
+    harpia/plugins/javascript/webaudio/meuplugin.py
+    harpia/plugins/c/openCV/meupluginnovo.py
+
+# Ajuda sobre o plugin
+
+O plugin deverá ter um atributo help que na classe Plugin é retornado por um método get_help(self).
+
+
+# Aparência do plugin
 
 Nesta classe, reimplementamos o método get_description que retorna as informações sobre o plugin. A descrição é um dicionário que deverá ter os seguintes campos:
 
 Label = Nome do plugin 
 Icon = Imagem / ícone do plugin
 Color = Cor do plugin em RGBA
-InTypes = Dicionário com índice e tipos de entradas
-OutTypes = Dicionário com índice e tipos de saídas
 TreeGroup = Grupo / Categoria do plugin
 
 Exemplo:
@@ -22,13 +29,10 @@ Exemplo:
         return {"Label": "Gain",
             "Icon": "images/show.png",
             "Color": "50:150:250:150",
-            "InTypes": {0: "HRP_WEBAUDIO_SOUND", 1: "HRP_WEBAUDIO_SOUND", 2: "HRP_WEBAUDIO_FLOAT"},
-            "OutTypes": {0: "HRP_WEBAUDIO_SOUND"},
             "TreeGroup": "Sound"
             }
 
-Os tipos de entrada e saída dependem da linguagem de programação e framework e são descritos aqui [Tipos de Entradas e saídas](Tipos-de-entradas-e-saídas).
-
+# Configuração Estática
 Caso o plugin tenha propriedades a serem configuradas pelo usuário, esta propriedade deverá ser adicionada na classe e descrita no método get_properties. Neste caso, este método também terá que ser reimplementado.
 
 Exemplo:
@@ -147,6 +151,9 @@ Plugins javascript/webaudio deverão também ter variáveis definidas a partir d
 
 
 
+# Configuração Dinâmica
 
+InTypes = Dicionário com índice e tipos de entradas
+OutTypes = Dicionário com índice e tipos de saídas
 
-
+Os tipos de entrada e saída dependem da linguagem de programação e framework e são descritos aqui [Tipos de Entradas e saídas](Tipos-de-entradas-e-saídas).
