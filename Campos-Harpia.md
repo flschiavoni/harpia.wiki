@@ -1,5 +1,3 @@
-Campos Harpia
-
 Os campos Harpias são uma coleção de componentes GTK 3.0 configuráveis a partir de um dicionário. Estes componentes servem para desenvolvimento rápido de formulários (GUI). A janela de propriedade dos plugins do Harpia é baseada nestes componentes.
 
 Todos os campos Harpia são um Gtk.Box que possuem um Label e um campo de formulário. Os campos de formulário variam de tipo para tipo sendo que atualmente temos os seguintes tipos de campos:
