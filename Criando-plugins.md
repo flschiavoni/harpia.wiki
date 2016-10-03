@@ -18,15 +18,16 @@ O plugin deverá ter um atributo help que na classe Plugin é retornado por um m
 
 Nesta classe, reimplementamos o método get_description que retorna as informações sobre o plugin. A descrição é um dicionário que deverá ter os seguintes campos:
 
-Label = Nome do plugin 
-Icon = Imagem / ícone do plugin
-Color = Cor do plugin em RGBA
-TreeGroup = Grupo / Categoria do plugin
+* Label = Nome do plugin 
+* Icon = Imagem / ícone do plugin
+* Color = Cor do plugin em RGBA
+* TreeGroup = Grupo / Categoria do plugin
 
 Exemplo:
 
     def get_description(self):
-        return {"Label": "Gain",
+        return {
+            "Label": "Gain",
             "Icon": "images/show.png",
             "Color": "50:150:250:150",
             "TreeGroup": "Sound"
