@@ -67,6 +67,13 @@ Uma vez finalizado, o plugin deve ser copiado para a pasta
 
 Note que é necessário permissão de root para fazer isto.
 
+# Adicionando um exemplo para o plugin
+
+Os exemplos do plugin deverão ser instalados no diretório e são arquivos salvos no próprio Harpia.
+
+    /usr/share/harpia/examples/
+
+
 # Configuração Estática
 
 Caso o plugin tenha propriedades a serem configuradas pelo usuário, esta propriedade deverá ser adicionada na classe e descrita no método get_properties. Neste caso, este método também terá que ser reimplementado.
