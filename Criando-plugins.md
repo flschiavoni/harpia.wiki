@@ -33,7 +33,35 @@ Exemplo:
             "TreeGroup": "Sound"
             }
 
+# Gerando código
+
+A geração de código é dividida em 5 seções de código: header, vars, function_call, dealloc e out_dealloc. Cada gerador utiliza estes campos de uma maneira. O plugin poderá então implementar 5 métodos para a geração de seu código. 
+
+    # ----------------------------------------------------------------------
+    def generate_header(self):
+        return ""
+
+    # ----------------------------------------------------------------------
+    def generate_vars(self):
+        return ""
+
+    # ----------------------------------------------------------------------
+    def generate_function_call(self):
+        return ""
+
+    # ----------------------------------------------------------------------
+    def generate_dealloc(self):
+        return ""
+
+    # ----------------------------------------------------------------------
+    def generate_out_dealloc(self):
+        return ""
+
+O conteúdo destes métodos variam de acordo com a linguagem de programação pois, obviamente o código a ser gerado é diferente em cada linguagem.
+
+
 # Configuração Estática
+
 Caso o plugin tenha propriedades a serem configuradas pelo usuário, esta propriedade deverá ser adicionada na classe e descrita no método get_properties. Neste caso, este método também terá que ser reimplementado.
 
 Exemplo:
@@ -60,30 +88,6 @@ Descrevendo a entrada no get_properties:
 Estas propriedades deverão utilizar os tipos HARPIA_TYPE contidos no pacote harpia.GUI.components. Cada tipo de campo possui um conjunto de atributos que devem ser especificados. Veja [Campos Harpia](Campos-Harpia).
 Note que a propriedade é um dicionário cuja chave é o nome da propriedade e o valor é o valor padrão do campo.
 
-A geração de código é dividida em 5 seções de código: header, vars, function_call, dealloc e out_dealloc. Cada gerador utiliza estes campos de uma maneira. O plugin poderá então implementar 5 métodos para a geração de seu código. 
-
-    # ----------------------------------------------------------------------
-    def generate_header(self):
-        return ""
-
-    # ----------------------------------------------------------------------
-    def generate_vars(self):
-        return ""
-
-    # ----------------------------------------------------------------------
-    def generate_function_call(self):
-        return ""
-
-    # ----------------------------------------------------------------------
-    def generate_dealloc(self):
-        return ""
-
-    # ----------------------------------------------------------------------
-    def generate_out_dealloc(self):
-        return ""
-
-
-O conteúdo destes métodos variam de acordo com a linguagem de programação pois, obviamente o código a ser gerado é diferente em cada linguagem.
 
 Todos os atributos do plugin poderão ser escritos na forma $nome_do_atributo$ e serão substituidos pelo seu valor no momento da geração do código. Por exemplo, o atributo $id$ é substituído pelo id único do plugin no diagrama e o atributo $type$ é substituído pelo nome do plugin.
 
