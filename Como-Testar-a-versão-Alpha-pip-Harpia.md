@@ -1,4 +1,6 @@
-# Como Testar a versão Alfa do instalador:
+## Testando a Versão Alfa
+Para testar a versão alfa do instalador digite no terminal:
+
 
 
 
