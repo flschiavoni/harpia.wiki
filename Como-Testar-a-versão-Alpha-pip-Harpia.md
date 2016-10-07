@@ -8,7 +8,7 @@ Para testar a versão alfa do instalador digite no terminal:
 
 O arquivo harpia.sh está sendo utilizado provisoriamente para resolver o problema das dependências que não se encontram no diretório pypi/sample.
 
-Atualmente o Harpia se encontra no servidor de teste https://testpypi.python.org/pypi/harpia/1.0a2
+Atualmente o Harpia se encontra no servidor de teste https://testpypi.python.org/pypi/harpia/1.0a3
 
 
 
