@@ -5,9 +5,11 @@ Como sincronizar o seu repositório com flschiavoni.
 No diretório local do seu repositório realize os seguintes comandos.
 
 Adicione o Repositório remoto flschiavoni:
+
     git remote add flavio https://github.com/flschiavoni/harpia.git
 
 Agora verifique se você está no ramo newgui:
+
     git checkout newgui
 
 Agora realize o fetch do repositório remoto:
