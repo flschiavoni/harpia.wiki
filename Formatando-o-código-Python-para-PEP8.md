@@ -11,7 +11,7 @@ Para realizar a mesma verificação em vários arquivos em um diretório:
 
     pep8 nome_do_diretorio
 
-Para ajustá-lo automaticamente
+Para ajustá-lo automaticamente:
   
     autopep8 nome_do_arquivo --in-place
 
