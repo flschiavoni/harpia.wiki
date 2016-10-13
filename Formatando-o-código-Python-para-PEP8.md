@@ -28,7 +28,9 @@ Para instalar os pacotes, basta clicar no menu EDIT, PREFERENCES, INSTALL, inser
     linter-flake8
 
 -Sublime:
-Primeiramente, vamos abrir o menu de pacotes através do atalho CTRL + SHIFT + P. Após, instalar o CONTROLE DE PACOTES. Para isso, clique em PACKAGE CONTROL: INSTALL PACKAGE no menu que aparecer. Instale também o PACKAGE CONTROL: INSTALL LOCAL DEPENDENCY para evitar problemas. Após a instalação, use novamente o atalho CTRL + SHIFT + P para abrir o menu de controle de pacotes. Selecione PACKAGE CONTROL: INSTALL PACKAGE, e desta vez, abrirá outra barra de busca com mais opções. Selecione e instale os seguintes pacotes:
-
-    SublimeLinter-pep8
+Abra o menu de pacotes através do atalho CTRL + SHIFT + P. Após, clique em PACKAGE CONTROL: INSTALL PACKAGE no menu que aparecer. Após a instalação, acesse o menu PREFERENCES, PACKAGE CONTROL. Selecione INSTALL PACKAGE no menu que aparecer. Instale os seguintes pacotes:
+    
     AutoPEP8
+    SublimeLinter-pep8
+    Python Flake8 Lint  
+    
