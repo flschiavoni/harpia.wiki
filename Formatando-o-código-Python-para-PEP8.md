@@ -42,11 +42,17 @@ Após o uso de alguma dessas ferramentas, é possível que vá surgir um erro re
 Para resolvê-lo, basta inverter a posição dos cabeçalhos para que a versão do GTK seja verificada e depois importada.
 
 Antes:
+
     from gi.repository import Gtk
     gi.require_version('Gtk', '3.0')
     gi.require_version('GooCanvas', '2.0')
 
 Depois:
+
     gi.require_version('Gtk', '3.0')
     gi.require_version('GooCanvas', '2.0')
     from gi.repository import Gtk
+
+Adicione também uma exceção ao PEP8 na parte mais superior do código:
+
+    # noqa: E402
