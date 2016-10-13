@@ -11,7 +11,7 @@ Para realizar a mesma verificação em vários arquivos em um diretório:
 
     pep8 nome_do_diretorio
 
-Para ajustá-lo automaticamente:
+Para ajustá-los automaticamente:
   
     autopep8 nome_do_arquivo --in-place
 
@@ -32,5 +32,21 @@ Abra o menu de pacotes através do atalho CTRL + SHIFT + P. Após, clique em PAC
     
     AutoPEP8
     SublimeLinter-pep8
-    Python Flake8 Lint  
-    
+    Python Flake8 Lint
+
+Após o uso de alguma dessas ferramentas, é possível que vá surgir um erro relacionado à ordem dos cabeçalhos:
+
+    PyGIWarning: Gtk was imported without specifying a version first. Use gi.require_version('Gtk', '3.0') before import to ensure that the right version gets loaded.
+  from gi.repository import Gtk
+
+Para resolvê-lo, basta inverter a posição dos cabeçalhos para que a versão do GTK seja verificada e depois importada.
+
+Antes:
+    from gi.repository import Gtk
+    gi.require_version('Gtk', '3.0')
+    gi.require_version('GooCanvas', '2.0')
+
+Depois:
+    gi.require_version('Gtk', '3.0')
+    gi.require_version('GooCanvas', '2.0')
+    from gi.repository import Gtk
