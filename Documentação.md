@@ -1,6 +1,10 @@
     sudo apt-get install python-sphinx
     sudo apt-get install pydoc
 
+Para ver documentação:
+
+    pydoc caminho/nome_do_arquivo.py
+
 
 
 http://thomas-cokelaer.info/tutorials/sphinx/introduction.html
