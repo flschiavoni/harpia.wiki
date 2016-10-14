@@ -2,8 +2,8 @@
 
 Exemplo:
 
-    print("FORA TEMER!")
-    print(_("FORA TEMER!"))
+    ANTES:      print("FORA TEMER!")
+    DEPOIS:     print(_("FORA TEMER!"))
 
 2 - Extrair as strings por meio do comando:
 	
