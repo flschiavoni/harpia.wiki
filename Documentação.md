@@ -29,7 +29,7 @@ Configurar arquivo "conf.py".
 
 Rodar "make html".
 
-Criar arquivos .rst com o comando "sphinx-apidoc -o 'pasta rst criada' 'caminho dos códigos'".
+Criar arquivos '.rst' com o comando "sphinx-apidoc -o 'pasta rst criada' 'caminho dos códigos'".
 
 Copiar 'index.rst', modules.rst e criar um diretorio chamado '_static', dentro da pasta rst.
 
