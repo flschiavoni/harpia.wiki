@@ -1,3 +1,33 @@
+1 - Inserir o método _() para cada uma das strings do código
+
+2 - Extrair as strings por meio do comando:
+	
+    pygettext -d linguagem -o linguagem.pot nome_do_codigo.py
+
+3 - Abrir o arquivo .pot contendo as strings do código através do comando:
+	
+    poedit linguagem.pot
+
+4 - Instalar o aspell e um dicionário de inglês para auxiliar nas traudções:
+
+    apt-get install aspell 
+    apt-get install aspell-en
+
+    en: inglês
+    es: espanhol
+    pt: português
+    fr: francês
+    it: italiano
+
+5 - Salvar o arquivo .mo
+
+6 - 
+
+
+
+
+... - Referências
+
 22.1. gettext — Multilingual internationalization services:  https://docs.python.org/2/library/gettext.html
 
 Translate Your Python 3 Program with the gettext Module: http://inventwithpython.com/blog/2014/12/20/translate-your-python-3-program-with-the-gettext-module/
