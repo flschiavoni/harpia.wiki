@@ -36,7 +36,8 @@ Abra o menu de pacotes através do atalho CTRL + SHIFT + P. Após, clique em PAC
 
 Após o uso de alguma dessas ferramentas, é possível que vá surgir um erro relacionado à ordem dos cabeçalhos:
 
-    PyGIWarning: Gtk was imported without specifying a version first. Use gi.require_version('Gtk', '3.0') before import to ensure that the right version gets loaded.
+    PyGIWarning: Gtk was imported without specifying a version first.
+    Use gi.require_version('Gtk', '3.0') before import to ensure that the right version gets loaded.
     from gi.repository import Gtk
 
 Para resolvê-lo, basta inverter a posição dos cabeçalhos para que a versão do GTK seja verificada e depois importada.
