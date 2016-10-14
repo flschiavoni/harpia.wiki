@@ -20,7 +20,7 @@ http://gisellezeno.com/tutorials/sphinx-for-python-documentation.html
 
 Configurando Sphinx.
 
-mkdir docs/rst/html -p
+mkdir docs/rst -p && mkdir docs/html -p
 
 Rodar comando "sphinx-quickstart" e seguir os passos.
 
