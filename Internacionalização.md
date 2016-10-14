@@ -13,11 +13,11 @@
     apt-get install aspell 
     apt-get install aspell-en
 
-en: inglês
-es: espanhol
-pt: português
-fr: francês
-it: italiano
+en: inglês /
+es: espanhol /
+pt: português /
+fr: francês /
+it: italiano /
 
 5 - Salvar o arquivo .mo
 
