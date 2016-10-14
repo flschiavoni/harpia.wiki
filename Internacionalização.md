@@ -1,5 +1,10 @@
 1 - Inserir o método _() para cada uma das strings do código
 
+Exemplo:
+
+    print("FORA TEMER!")
+    print(_("FORA TEMER!"))
+
 2 - Extrair as strings por meio do comando:
 	
     pygettext -d linguagem -o linguagem.pot nome_do_codigo.py
