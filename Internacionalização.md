@@ -41,5 +41,7 @@ gettext – Message Catalogs: https://pymotw.com/2/gettext/
 
 gettext — Message Catalogs: https://pymotw.com/3/gettext/
 
+Passo a Passo: https://ndvo.wordpress.com/2009/05/26/usando-gettext-com-o-python/
+
 
 
