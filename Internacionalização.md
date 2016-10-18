@@ -45,5 +45,7 @@ Passo a Passo: https://ndvo.wordpress.com/2009/05/26/usando-gettext-com-o-python
 
 Passo a Passo: http://wiki.python.org.br/TraduzindoSeuPrograma
 
+https://www.vivaolinux.com.br/dica/Internacionalizacao-dos-programas-em-Python
+
 
 
