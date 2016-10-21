@@ -31,7 +31,48 @@ pt: português /
 fr: francês /
 it: italiano /
 
-6 -
+6 - **TESTANDO**
+Dentro do diretório do seu código, crie a seguinte hierarquia de pastas:
+    
+    locale/pt_BR/LC_MESSAGES/nome_do_codigo.mo
+
+No lugar de pt_BR, defina seu idioma escolhido. Para cada idioma, deve haver uma pasta dentro de locale com o nome do idioma. Dentro desta, uma pasta chamada LC_MESSAGES. E só então, dentro de LC_MESSAGES, o arquivo .mo da tradução correspondente.
+
+**EXEMPLO FUNCIONAL:**
+
+    #!/usr/bin/env python
+    # -*- coding: <utf-8> -*-
+
+    import gettext
+
+    nameFileTraduction = 'nome_do_codigo'  # nome do arquivo de traducao
+
+    namefolderLocationFileTraduction = 'locale'
+    #  localizacao inicial do arquivo de traducao,
+    #  a localizacao completa eh locale\pt_BR\LC_MESSAGES
+
+    language = gettext.translation(
+        nameFileTraduction,
+        namefolderLocationFileTraduction, languages=["en_US"])
+    #  Default é setado como en_US para os casos em que não há tradução disponivel
+    #  para o idioma do usuario
+
+    language.install()  # instalacao da Linguagem requerida
+
+    _ = language.gettext  # renomeando o gettext para _
+
+    print _("Hello World!!!")  # O seu programa continua basicamento o mesmo
+    print _("GET OUT TEMER")
+
+Crie várias traduções e depois altere o idioma do terminal para testar o funcionamento. Use o seguinte comando para exibir o idioma do seu sistema:
+
+    echo $LANG
+
+Altera a linguagem do sistema temporariamente para en_US, ou outra lingaugem de sua escolha (apenas em um terminal):
+
+    export LANG=en_US
+ 
+A cada mudança na linguagem do terminal, execute novamente o código e você verá as strings mudando de linguagem.
 
 7 - 
 
@@ -56,30 +97,6 @@ Viva o Linux: https://www.vivaolinux.com.br/dica/Internacionalizacao-dos-program
 
 I18N: http://www.mattlayman.com/2015/i18n.html
 
-**EXEMPLO FUNCIONAL:**
 
-    #!/usr/bin/env python
-    # -*- coding: <utf-8> -*-
-
-    import gettext
-
-    nameFileTraduction = 'hello'  # nome do arquivo de traducao
-
-    namefolderLocationFileTraduction = 'locale'
-    #  localizacao inicial do arquivo de traducao,
-    #  a localizacao completa eh locale\pt_BR\LC_MESSAGES
-
-    language = gettext.translation(
-        nameFileTraduction,
-        namefolderLocationFileTraduction, languages=["en_US"])
-    #  Default é setado como en_US para os casos em que não há tradução disponivel
-    #  para o idioma do usuario
-
-    language.install()  # instalacao da Linguagem requerida
-
-    _ = language.gettext  # renomeando o gettext para _
-
-    print _("Hello World!!!")  # O seu programa continua basicamento o mesmo
-    print _("GET OUT TEMER")
 
 
