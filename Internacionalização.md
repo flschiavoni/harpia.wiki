@@ -32,6 +32,7 @@ fr: francês /
 it: italiano /
 
 6 - **TESTANDO**
+
 Dentro do diretório do seu código, crie a seguinte hierarquia de pastas:
     
     locale/pt_BR/LC_MESSAGES/nome_do_codigo.mo
