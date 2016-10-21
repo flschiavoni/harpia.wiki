@@ -18,7 +18,7 @@
 	
     poedit linguagem.pot
 
-5 - **Instalar o aspell e um dicionário de inglês para auxiliar nas traudções (OPCIONAL):**
+5 - **Instalar o aspell e um dicionário de inglês para auxiliar nas traduções (OPCIONAL):**
 
     apt-get install aspell 
     apt-get install aspell-en
