@@ -20,7 +20,7 @@
 
 Criar uma nova tradução dentro do poedit. Selecione o idioma de saída, edite as strings e salve o arquivo .mo.
 
-5 - **Instalar o aspell e um dicionário de inglês pode auxiliar nas traduções (OPCIONAL):**
+5 - **Instalar o aspell e um dicionário de inglês podem auxiliar nas traduções (OPCIONAL):**
 
     apt-get install aspell 
     apt-get install aspell-en
