@@ -82,21 +82,25 @@ A cada mudança na linguagem do terminal, execute novamente o código e você ve
 
 8 - **Referências**
 
-22.1. gettext — Multilingual internationalization services:  https://docs.python.org/2/library/gettext.html
+https://pymotw.com/2/gettext/
 
-Translate Your Python 3 Program with the gettext Module: http://inventwithpython.com/blog/2014/12/20/translate-your-python-3-program-with-the-gettext-module/
+https://pymotw.com/3/gettext/
 
-gettext – Message Catalogs: https://pymotw.com/2/gettext/
+http://www.mattlayman.com/2015/i18n.html
 
-gettext — Message Catalogs: https://pymotw.com/3/gettext/
+https://docs.python.org/2/library/gettext.html
 
-Passo a Passo: https://ndvo.wordpress.com/2009/05/26/usando-gettext-com-o-python/
+http://wiki.python.org.br/TraduzindoSeuPrograma
 
-Passo a Passo: http://wiki.python.org.br/TraduzindoSeuPrograma
+http://ndvo.blog.br/pt-br/usando-gettext-com-o-python/
 
-Viva o Linux: https://www.vivaolinux.com.br/dica/Internacionalizacao-dos-programas-em-Python
+https://ndvo.wordpress.com/2009/05/26/usando-gettext-com-o-python/
 
-I18N: http://www.mattlayman.com/2015/i18n.html
+http://achilles-keep-moving.blogspot.com.br/2011/07/minimal-tutorial-for-python.html
+
+http://inventwithpython.com/blog/2014/12/20/translate-your-python-3-program-with-the-gettext-module/
+
+Viva o Linux: https://www.vivaolinux.com.br/dica/Internacionalizacao-dos-programas-em-Python (MELHOR LINK)
 
 
 
