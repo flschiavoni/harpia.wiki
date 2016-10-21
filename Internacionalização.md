@@ -1,9 +1,12 @@
 1 - Inserir o método _() para cada uma das strings do código
 
-Exemplo:
+Exemplos:
 
     ANTES:      print("FORA TEMER!")
     DEPOIS:     print(_("FORA TEMER!"))
+
+    ANTES:      print('Olá, %s! Você tomou %s milkshakes!' % (nome, valor))
+    DEPOIS:     print(_('Olá, %s! Você tomou %s milkshakes!') % (nome, valor))
 
 2 - Extrair as strings por meio do comando:
 	
@@ -13,7 +16,7 @@ Exemplo:
 	
     poedit linguagem.pot
 
-4 - Instalar o aspell e um dicionário de inglês para auxiliar nas traudções:
+4 - Instalar o aspell e um dicionário de inglês para auxiliar nas traudções (OPCIONAL):
 
     apt-get install aspell 
     apt-get install aspell-en
@@ -31,7 +34,7 @@ it: italiano /
     ... EM CONSTRUÇÃO ...
 
 
-... - Referências
+7 - Referências
 
 22.1. gettext — Multilingual internationalization services:  https://docs.python.org/2/library/gettext.html
 
@@ -45,7 +48,7 @@ Passo a Passo: https://ndvo.wordpress.com/2009/05/26/usando-gettext-com-o-python
 
 Passo a Passo: http://wiki.python.org.br/TraduzindoSeuPrograma
 
-https://www.vivaolinux.com.br/dica/Internacionalizacao-dos-programas-em-Python
+Viva o Linux: https://www.vivaolinux.com.br/dica/Internacionalizacao-dos-programas-em-Python
 
 
 
