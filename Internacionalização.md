@@ -2,7 +2,7 @@
 
     import gettext
 
-2 - ### Inserir o método _() para cada uma das strings do código
+2 - **Inserir o método _() para cada uma das strings do código**
 
 Exemplos:
 
@@ -12,15 +12,15 @@ Exemplos:
     ANTES:      print('Olá, %s! Você tomou %s milkshakes!' % (nome, valor))
     DEPOIS:     print(_('Olá, %s! Você tomou %s milkshakes!') % (nome, valor))
 
-3 - ### Extrair as strings por meio do comando:
+3 - **Extrair as strings por meio do comando:**
 	
     pygettext -d linguagem -o linguagem.pot nome_do_codigo.py
 
-4 - ### Abrir o arquivo .pot contendo as strings do código através do comando:
+4 - **Abrir o arquivo .pot contendo as strings do código através do comando:**
 	
     poedit linguagem.pot
 
-5 - ### Instalar o aspell e um dicionário de inglês para auxiliar nas traudções (OPCIONAL):
+5 - **Instalar o aspell e um dicionário de inglês para auxiliar nas traudções (OPCIONAL):**
 
     apt-get install aspell 
     apt-get install aspell-en
@@ -31,14 +31,14 @@ pt: português /
 fr: francês /
 it: italiano /
 
-6 - ### Salvar o arquivo .mo
+6 - **Salvar o arquivo .mo**
 
 7 - 
 
     ... EM CONSTRUÇÃO ...
 
 
-8 - ### Referências
+8 - **Referências**
 
 22.1. gettext — Multilingual internationalization services:  https://docs.python.org/2/library/gettext.html
 
@@ -56,7 +56,7 @@ Viva o Linux: https://www.vivaolinux.com.br/dica/Internacionalizacao-dos-program
 
 I18N: http://www.mattlayman.com/2015/i18n.html
 
-EXEMPLO FUNCIONAL:
+**EXEMPLO FUNCIONAL:**
 
     #!/usr/bin/env python
     # -*- coding: <utf-8> -*-
