@@ -18,11 +18,9 @@
 	
     poedit linguagem.pot
 
-Criar uma nova tradução dentro do poedit. Selecione o idioma de saída, edite as strings, salve o arquivo. Pelo terminal, também é possível converter o arquivo .pot para .mo através do comando: 
+Criar uma nova tradução dentro do poedit. Selecione o idioma de saída, edite as strings e salve o arquivo .mo.
 
-    msgfmt hello.pot -o hello.mo
-
-5 - **Instalar o aspell e um dicionário de inglês para auxiliar nas traduções (OPCIONAL):**
+5 - **Instalar o aspell e um dicionário de inglês pode auxiliar nas traduções (OPCIONAL):**
 
     apt-get install aspell 
     apt-get install aspell-en
@@ -33,7 +31,7 @@ pt: português /
 fr: francês /
 it: italiano /
 
-6 - **Salvar o arquivo .mo**
+6 -
 
 7 - 
 
