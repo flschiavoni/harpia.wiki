@@ -1,10 +1,8 @@
-1 - **Realizar a importação do módulo gettext**
+1 - **Realizar a importação do módulo gettext:**
 
     import gettext
 
-2 - **Inserir o método _() para cada uma das strings do código**
-
-Exemplos:
+2 - **Inserir o método _() para cada uma das strings do código. Exemplos:**
 
     ANTES:      print("FORA TEMER!")
     DEPOIS:     print(_("FORA TEMER!"))
