@@ -56,5 +56,29 @@ Viva o Linux: https://www.vivaolinux.com.br/dica/Internacionalizacao-dos-program
 
 I18N: http://www.mattlayman.com/2015/i18n.html
 
+EXEMPLO FUNCIONAL:
+
+    #!/usr/bin/env python
+    # -*- coding: <utf-8> -*-
+
+    import gettext
+
+    nameFileTraduction = 'hello'  # nome do arquivo de traducao
+
+    namefolderLocationFileTraduction = 'locale'  # localizacao inicial do arquivo
+    #  de traducao, a localizacao completa eh locale\pt_BR\LC_MESSAGES
+
+    language = gettext.translation(
+        nameFileTraduction,
+        namefolderLocationFileTraduction, languages=["en_US"])
+    #  Default é setado como en_US para os casos em que não há tradução disponivel
+    #  para o idioma do usuario
+
+    language.install()  # instalacao da Linguagem requerida
+
+    _ = language.gettext  # renomeando o gettext para _
+
+    print _("Hello World!!!")  # O seu programa continua basicamento o mesmo
+    print _("GET OUT TEMER")
 
 
