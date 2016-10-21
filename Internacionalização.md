@@ -12,11 +12,15 @@
 
 3 - **Extrair as strings por meio do comando:**
 	
-    pygettext -d linguagem -o linguagem.pot nome_do_codigo.py
+    pygettext -o nome_do_codigo.pot nome_do_codigo.py
 
 4 - **Abrir o arquivo .pot contendo as strings do código através do comando:**
 	
     poedit linguagem.pot
+
+Criar uma nova tradução dentro do poedit. Selecione o idioma de saída, edite as strings, salve o arquivo. Pelo terminal, também é possível converter o arquivo .pot para .mo através do comando: 
+
+    msgfmt hello.pot -o hello.mo
 
 5 - **Instalar o aspell e um dicionário de inglês para auxiliar nas traduções (OPCIONAL):**
 
