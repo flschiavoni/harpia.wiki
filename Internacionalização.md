@@ -65,8 +65,9 @@ EXEMPLO FUNCIONAL:
 
     nameFileTraduction = 'hello'  # nome do arquivo de traducao
 
-    namefolderLocationFileTraduction = 'locale'  # localizacao inicial do arquivo
-    #  de traducao, a localizacao completa eh locale\pt_BR\LC_MESSAGES
+    namefolderLocationFileTraduction = 'locale'
+    #  localizacao inicial do arquivo de traducao,
+    #  a localizacao completa eh locale\pt_BR\LC_MESSAGES
 
     language = gettext.translation(
         nameFileTraduction,
