@@ -54,5 +54,7 @@ Passo a Passo: http://wiki.python.org.br/TraduzindoSeuPrograma
 
 Viva o Linux: https://www.vivaolinux.com.br/dica/Internacionalizacao-dos-programas-em-Python
 
+I18N: http://www.mattlayman.com/2015/i18n.html
+
 
 
