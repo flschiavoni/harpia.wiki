@@ -1,4 +1,4 @@
-1 - ### Realizar a importação do módulo gettext
+1 - **Realizar a importação do módulo gettext**
 
     import gettext
 
