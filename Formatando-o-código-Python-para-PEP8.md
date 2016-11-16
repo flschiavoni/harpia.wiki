@@ -19,6 +19,12 @@ Para ajustar vários arquivos automaticamente:
 
     autopep8 nome_do_diretorio -r --in-place
 
+Algumas modificações automáticas do AUTOPEP8 podem causar problemas no funcionamento no código, mas no caso de surgirem dúvidas, é possível utilizar o modo agressivo do AUTOPEP8 que realiza mudanças mais complexas no código. ATENÇÃO: Esse método pode ocasionar erros. Use com cautela.
+
+    autopep8 --in-place --aggressive --aggressive nome_do_arquivo
+
+Mais informações sobre o modo agressivo do AUTOPEP*: https://pypi.python.org/pypi/autopep8
+
 Além desses métodos, é possível utilizar pacotes para os editores de texto sublime e atom com a capacidade de encontrar conformidades no código:
 
 -Atom:
