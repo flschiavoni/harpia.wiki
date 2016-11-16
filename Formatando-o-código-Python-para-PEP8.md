@@ -23,7 +23,7 @@ Algumas modificações automáticas do AUTOPEP8 podem causar problemas no funcio
 
     autopep8 --in-place --aggressive --aggressive nome_do_arquivo
 
-Mais informações sobre o modo agressivo do AUTOPEP*: https://pypi.python.org/pypi/autopep8
+Mais informações sobre o modo agressivo do AUTOPEP8: https://pypi.python.org/pypi/autopep8
 
 Além desses métodos, é possível utilizar pacotes para os editores de texto sublime e atom com a capacidade de encontrar conformidades no código:
 
@@ -34,7 +34,7 @@ Para instalar os pacotes, basta clicar no menu EDIT, PREFERENCES, INSTALL, inser
     linter-flake8
 
 -Sublime:
-Abra o menu de pacotes através do atalho CTRL + SHIFT + P. Após, clique em PACKAGE CONTROL: INSTALL PACKAGE no menu que aparecer. Após a instalação, acesse o menu PREFERENCES, PACKAGE CONTROL. Selecione INSTALL PACKAGE no menu que aparecer. Instale os seguintes pacotes:
+O PACKAGE CONTROL só está diponível na versão paga do programa. Abra o menu de pacotes através do atalho CTRL + SHIFT + P. Após, clique em PACKAGE CONTROL: INSTALL PACKAGE no menu que aparecer. Após a instalação, acesse o menu PREFERENCES, PACKAGE CONTROL. Selecione INSTALL PACKAGE no menu que aparecer. Instale os seguintes pacotes:
     
     AutoPEP8
     SublimeLinter-pep8
