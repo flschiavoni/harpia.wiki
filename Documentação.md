@@ -2,7 +2,6 @@
  
     sudo apt-get install python-sphinx
     sudo apt-get install pydoc
-    pip install sphinx_rtd_theme
 
 ###Configurando fontes de documentação
 
@@ -43,9 +42,6 @@ Configurar arquivo "conf.py". Adicione no arquivo _../docs/source/config.py_:
 
     import sys
     import os
-    import sphinx_rtd_theme
-    html_theme = "sphinx_rtd_theme"
-    html_theme_path = [sphinx_rtd_theme.get_html_theme_path()]
     sys.path.insert(0, os.path.abspath('../..'))
 
 Gerar arquivos: '.rst':
@@ -56,5 +52,13 @@ Executando a montagem:
 
     make html
 
+A página é construída no diretório:
+
+    ../harpia/docs/build/html/
+
+###Referências
+
+* [http://www.sphinx-doc.org/pt_BR/stable/tutorial.html](http://www.sphinx-doc.org/pt_BR/stable/tutorial.html)
+* [http://gisellezeno.com/tutorials/sphinx-for-python-documentation.html](http://gisellezeno.com/tutorials/sphinx-for-python-documentation.html)
 
 
