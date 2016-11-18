@@ -56,6 +56,14 @@ A página é construída no diretório:
 
     ../harpia/docs/build/html/
 
+### Como comentar o código para gerar a documentação
+
+Link: 
+
+[https://pythonhosted.org/an_example_pypi_project/sphinx.html#full-code-example](https://pythonhosted.org/an_example_pypi_project/sphinx.html#full-code-example)
+
+
+
 ###Referências
 
 * [http://www.sphinx-doc.org/pt_BR/stable/tutorial.html](http://www.sphinx-doc.org/pt_BR/stable/tutorial.html)
