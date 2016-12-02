@@ -79,12 +79,14 @@ Depois da descrição do método, define-se os parâmetros do mesmo:
 
 Por fim, documentamos os retornos, informados os tipos e a descrição.  
 
+Exemplo:
+
      Returns:
             * **Types**: :class:`tipo<tipo>`, class:`tipo<tipo>` and class:`tipo<tipo>`
             Descrição.
         """
 
-Exemplo:
+**Exemplo completo:**
 
     def get_output_port_name(self, number):
         """
