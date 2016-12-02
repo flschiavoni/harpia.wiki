@@ -56,16 +56,50 @@ A página é construída no diretório:
 
     ../harpia/docs/build/html/
 
-### Como comentar o código para gerar a documentação
+###Como comentar o código para gerar a documentação
 
-Link: 
+Observação: É importante seguir o mesmo padrão de indentação e espaçamento.
 
-[https://pythonhosted.org/an_example_pypi_project/sphinx.html#full-code-example](https://pythonhosted.org/an_example_pypi_project/sphinx.html#full-code-example)
+**Classes:** Descrição da classe entre aspas (3 aspas)
 
+Exemplo:
 
+    class Plugin(object):
+        """
+        This class contains the base attributes of each plug-in,
+        their position on the screen, id and others applicable properties for each one.
+        """
+
+**Métodos:** Além da descrição do método, definimos como descrever os seus parâmetros e retornos. 
+
+Depois da descrição do método, define-se os parâmetros do mesmo: 
+    
+    Parameters:
+        * **nome** (:class:`tipo<tipo>`): Descrição.
+
+Por fim, documentamos os retornos, informados os tipos e a descrição.  
+
+     Returns:
+            * **Types**: :class:`tipo<tipo>`, class:`tipo<tipo>` and class:`tipo<tipo>`
+            Descrição.
+        """
+
+Exemplo:
+
+    def get_output_port_name(self, number):
+        """
+        Returns output port name
+
+        Parameters:
+            * **number** (:class:`int<int>`): The output port number
+        Returns:
+            * **Types**: :class:`str<str>`
+            The return value.
+        """
+        return "block_" + str(self.id) + "o" + str(number)
 
 ###Referências
-
+* [https://pythonhosted.org/an_example_pypi_project/sphinx.html#full-code-example](https://pythonhosted.org/an_example_pypi_project/sphinx.html#full-code-example)
 * [http://www.sphinx-doc.org/pt_BR/stable/tutorial.html](http://www.sphinx-doc.org/pt_BR/stable/tutorial.html)
 * [http://gisellezeno.com/tutorials/sphinx-for-python-documentation.html](http://gisellezeno.com/tutorials/sphinx-for-python-documentation.html)
 
