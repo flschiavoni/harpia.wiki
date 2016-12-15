@@ -1,5 +1,3 @@
-Testes para o Harpia - Criando e executando
-===========================================
 
 Os testes desenvolvidos serão responsáveis pela busca de erros e falhas presentes no projeto.
 
@@ -7,7 +5,7 @@ Para isto, é necessário a instalação da ferramenta [**pytest**](http://doc.p
 
 --------------------------
 #INSTALAÇÃO DAS FERRAMENTAS
---------------------------
+
 ## PYTEST
 Caso tenha o **pytest** (verificar se tem o mesmo): ``` pytest --version ```
 
