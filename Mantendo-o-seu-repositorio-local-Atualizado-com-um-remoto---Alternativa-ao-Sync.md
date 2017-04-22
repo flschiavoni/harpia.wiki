@@ -2,11 +2,11 @@
 
 Uma vez que você já possui o repositório remoto do flavio adicionado, execute:
 
-    git pull flavio newgui
+    git pull flavio master
 
 Agora envie para o seu repositório através de 
 
-    git push origin newgui
+    git push origin master
 
 Caso não tenha o repositório remoto do flavio adicionado, execute:
 
