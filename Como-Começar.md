@@ -22,10 +22,6 @@ Acesse a pasta do harpia que foi baixada.
 
 * **cd harpia**
 
-Mude de ramo através do comando 
-
-* **git checkout newgui**
-
 ## Instalação e execução
 
 Instale o harpia
