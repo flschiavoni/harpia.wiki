@@ -8,16 +8,16 @@ Adicione o Repositório remoto flschiavoni:
 
     git remote add flavio https://github.com/flschiavoni/harpia.git
 
-Agora verifique se você está no ramo newgui:
+Agora verifique se você está no ramo master:
 
-    git checkout newgui
+    git checkout master
 
 Agora realize o fetch do repositório remoto:
 
-    git fetch flavio newgui
+    git fetch flavio master
 
 Agora faça o merge:
 
-    git merge flavio/newgui
+    git merge flavio/master
 
 Verifique se ocorreu conflitos e realize o push para o seu repositório.
