@@ -4,7 +4,9 @@ Bem vindo a wiki do harpia!!
 
 [Criando Plugins](Criando-Plugins)
 
+[Criando um pacote debian](https://github.com/flschiavoni/harpia/wiki/Como-Criar-um-pacote-Debian---Manualmente-e-autom%C3%A1tico-a-partir-de-setup.py)
 
-[Fazendo um Sync com o repositorio remoto](Sync)
+[Criando um pacote pypi](https://github.com/flschiavoni/harpia/wiki/Como-criar-um-pacote-para-o-pypi)
 
-[Uma Alternativa ao fetch - Sync utilizando Pull](Mantendo o seu repositorio local Atualizado com um remoto Alternativa ao Sync)
+[Fazendo um Sync com o repositório remoto](Sync)
+
