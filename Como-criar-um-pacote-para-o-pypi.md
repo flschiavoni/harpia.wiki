@@ -114,6 +114,8 @@ Enviando o pacote
 
 [How to Host your Python Package on PyPI with GitHub](https://www.codementor.io/arpitbhayani/host-your-python-package-using-github-on-pypi-du107t7ku)
 
+[How to submit a package to PyPI](http://peterdowns.com/posts/first-time-with-pypi.html)
+
 [Documentação](https://wiki.python.org/moin/CheeseShopTutorial#Submitting_Packages_to_the_Package_Index)
 
 # Video Aulas
