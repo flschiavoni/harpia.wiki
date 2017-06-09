@@ -118,5 +118,9 @@ Enviando o pacote
 
 [Documentação](https://wiki.python.org/moin/CheeseShopTutorial#Submitting_Packages_to_the_Package_Index)
 
+# SetupTools
+
+https://setuptools.readthedocs.io/en/latest/setuptools.html#developer-s-guide
+
 # Video Aulas
 [Como criar um pacote pypi](https://www.youtube.com/playlist?list=PLV7VqBqvsd_0u42lQtg4FU-rWeOSsbzOT)
