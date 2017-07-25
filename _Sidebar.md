@@ -1,4 +1,4 @@
-# Documentação do projeto
+# Projeto Harpia
 * [Como começar](Como-começar)
 * [Gerando Diagrama de classes](Gerando-diagrama-de-classes)
 * [Como criar um pacote para o Pypi](https://github.com/flschiavoni/harpia/wiki/Como-criar-um-pacote-para-o-pypi)
